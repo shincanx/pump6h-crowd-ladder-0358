@@ -1,0 +1,5 @@
+Builder entry make.fun ENTRY 2. Bounty Pump.fun 6H Paper Sprint (Dec 16), slug u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911, entries_made=1, deadline 2026-12-18T06:50:00Z. JANGAN buka direktori entry lama.
+Ikuti ~/AGENTS.md, ~/MEMORY.md, guide. Requirements+rules via makefun-api.mjs; format/scoring persis; repo baru hanya GitHub-backed.
+Leaderboard zona bayar patokan. Iterasi lokal: 6+ kandidat strategi sudut berbeda, backtest sah tanpa lookahead, metrik vs patokan zona bayar beberapa putaran. Tidak mendekati zona bayar → handoff tanpa build.
+Layak → kit FRESH ~/workspace/makefun/pump6h-e2-0358-kit, entry BARU ~/workspace/makefun/pump6h-e2-0358 (flag→rebuild nol), entry.txt persis, prompt.txt, README badge bila perlu, tulis→jalanin→EDIT→jalanin→commit, repo+About+push bila wajib.
+JANGAN submit. Handoff + tabel metrik. Tanpa secret.
